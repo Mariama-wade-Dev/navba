@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=700&family=Montserrat:ital,wght@0,800;1,800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="mari.css">
+    <title>Mon navbar</title>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <a href="#">DevArt</a>
+            </div>
+            <ul class="links">
+                <li><a href="Hero">Acceuil</a></li>
+                <li><a href="media">Media</a></li>
+                <li><a href="about">A propos</a></li>
+                <li><a href="contact">Contact</a></li>
+            </ul>
+            <div class="buttons">
+                <a href="#" class="action-button pro">Espace Pro</a>
+                <a href="#" class="action-button ">Se connecter</a>
+            </div>
+
+            <div class="burger-menu-button">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+
+        <div class="burger-menu  ">
+            <ul class="links">
+                <li><a href="Hero">Acceuil</a></li>
+                <li><a href="media">Media</a></li>
+                <li><a href="about">A propos</a></li>
+                <li><a href="contact">Contact</a></li>
+                <div class="divider"></div>
+                <div class="buttons-burger-menu">
+                    <a href="#" class="action-button pro">Espace Pro</a>
+                    <a href="#" class="action-button ">Se connecter</a>
+                </div>
+            </ul>
+        </div>
+    </header>
+    
+<section class="cards">
+  <div class="card">
+    <img src="https://picsum.photos/400/250" alt="Innovation digitale">
+    <h3>Innovation Digitale</h3>
+    <p>
+      Nous créons des solutions numériques modernes qui 
+      transforment vos idées en projets concrets, grâce à 
+      la créativité et à la technologie.
+    </p>
+  </div>
+
+  <div class="card">
+    <img src="https://picsum.photos/401/250" alt="Accompagnement personnalisé">
+    <h3>Accompagnement Personnalisé</h3>
+    <p>
+      Chaque client est unique. Nous vous accompagnons étape par étape 
+      pour développer des solutions adaptées à vos besoins 
+      et atteindre vos objectifs.
+    </p>
+  </div>
+
+  <div class="card">
+    <img src="https://picsum.photos/402/250" alt="Excellence et qualité">
+    <h3>Excellence & Qualité</h3>
+    <p>
+      Nos services sont pensés pour garantir performance, 
+      fiabilité et satisfaction afin de bâtir des partenariats durables.
+    </p>
+  </div>
+</section>
+
+
+   
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>DevArt</h4>
+                <p>Construire des solutions modernes et créatives.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liens utiles</h4>
+                <ul>
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">A propos</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>Email : contact@devart.com</p>
+                <p>Téléphone : +221 77 000 00 00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 DevArt - Tous droits réservés</p>
+        </div>
+
+
+        <script>
+            const burgerMenuButton = document.querySelector('.burger-menu-button')
+            const burgerMenuButtonIcon = document.querySelector('.burger-menu-button i')
+            const burgerMenu = document.querySelector('.burger-menu')
+
+            burgerMenuButton.onclick = function () {
+                burgerMenu.classList.toggle('open')
+                const isOpen = burgerMenu.classList.contains('open')
+                burgerMenuButtonIcon.classList = isOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars'
+            }
+        </script>
+    </footer>
+</body>
+
+</html>
